@@ -22,6 +22,17 @@ Durante o projeto, utilizei o NotebookLM para organizar materiais de estudo, rea
 
 ---
 
+# 🤖 NotebookLM
+
+Como parte deste projeto, utilizei o NotebookLM para organizar os materiais de estudo sobre Python, realizar pesquisas, testar diferentes prompts, gerar resumos e consolidar o aprendizado.
+
+O notebook reúne todas as fontes utilizadas, as perguntas realizadas e os conteúdos produzidos durante o processo de estudo.
+
+🔗 **Acesse o NotebookLM:**
+https://notebook.google.com/notebook/bbed6f6a-823e-448c-855b-f023ec0f6a6e
+
+---
+
 # 📚 Fontes Utilizadas
 
 Durante os estudos utilizei materiais de diferentes fontes para obter uma visão ampla sobre Python.
